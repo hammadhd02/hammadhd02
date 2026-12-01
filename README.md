@@ -2,57 +2,58 @@
 
 # Hi, I'm Mohammad Hammad 👋
 
-### AI & Data Analytics Student | Python | Machine Learning
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=555555&center=true&vCenter=true&width=600&lines=AI+%26+Data+Enthusiast;Machine+Learning+Explorer;Python+Developer;Building+Practical+Projects" alt="Typing Introduction" />
 
-Building ideas into intelligent solutions.
+<br>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00D9FF?style=for-the-badge)](https://imhammad.online)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
-[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:YOUR_EMAIL)
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-- 🎓 BCA student at LNCT University, Bhopal
-- 🤖 Interested in Artificial Intelligence and Machine Learning
-- 📊 Exploring Data Analytics and Data Science
-- 💻 Working with Python, Java, C++ and SQL
-- 🚀 Building practical projects and learning new technologies
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-![My Skills](https://skillicons.dev/icons?i=python,java,cpp,html,css,js,mysql,git,github,vscode)
+<a href="https://www.imhammad.online">Portfolio</a> •
+<a href="https://linkedin.com/in/hammadhd02">LinkedIn</a> •
+<a href="https://github.com/hammadhd02">GitHub</a>
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
+### About Me
 
-- 📩 Spam Message Detector — Python, ML, Streamlit
-- 🚆 Railway Reservation System — C++, Qt
+I'm passionate about technology, driven by curiosity, inspired by innovation, and focused on building the future.
+
+- 🎓 BCA – Artificial Intelligence & Data Analytics
+- 🤖 Exploring Artificial Intelligence and Machine Learning
+- 🐍 Learning Python, Java and SQL
+- 💡 Interested in solving real-world problems through technology
+
+### Tech Stack
+
+**Languages**
+
+Python · Java · SQL · C++
+
+**AI & Data**
+
+Machine Learning · Pandas · NumPy · Scikit-learn
+
+**Tools**
+
+Git · GitHub · VS Code · Jupyter Notebook
+
+### Featured Project
+
+**Spam Message Detector**
+
+A machine learning project that identifies whether a message is spam or legitimate.
+
+- [Live Demo](https://spam-message-detector-mohdhammadhd.streamlit.app/)
+- [Source Code](https://github.com/hammadhd02/spam-message-detector)
 
 ---
 
-## 📊 GitHub Statistics
-
 <div align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Hammadhd02&layout=compact&theme=tokyonight)
+### Let's Connect
 
-
-
----
-
-<div align="center">
-
-### Thanks for visiting! ⭐
+[Portfolio](https://www.imhammad.online) ·
+[LinkedIn](https://linkedin.com/in/hammadhd02) ·
+[GitHub](https://github.com/hammadhd02)
 
 </div>
