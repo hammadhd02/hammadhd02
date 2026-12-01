@@ -1,8 +1,10 @@
 <div align="center">
 
-# Hi, I'm Mohammad Hammad 👋
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=32&duration=2500&pause=1000&color=0969DA&center=true&vCenter=true&width=600&height=60&lines=Hey%2C+I'm+Hammad+%F0%9F%91%8B;Welcome+to+my+GitHub!" alt="I'm Hammad" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=555555&center=true&vCenter=true&width=600&lines=AI+%26+Data+Enthusiast;Machine+Learning+Explorer;Python+Developer;Building+Practical+Projects" alt="Typing Introduction" />
+<br>
+
+### Data Science Enthusiast | Always Learning, Always Building
 
 <br>
 
@@ -14,46 +16,43 @@
 
 ---
 
-### About Me
+### A Little About Me
 
-I'm passionate about technology, driven by curiosity, inspired by innovation, and focused on building the future.
+I'm a student exploring the world of data, programming, and technology.
 
-- 🎓 BCA – Artificial Intelligence & Data Analytics
-- 🤖 Exploring Artificial Intelligence and Machine Learning
-- 🐍 Learning Python, Java and SQL
-- 💡 Interested in solving real-world problems through technology
+- 📊 Interested in Data Science and working with data.
+- 🐍 Learning Python and improving my programming skills.
+- 🧠 Exploring Machine Learning, one concept at a time.
+- 🛠️ Building small projects to turn what I learn into practice.
+- 🌱 Always curious to learn something new.
 
-### Tech Stack
+### Currently Exploring
 
-**Languages**
+| Area | Focus |
+|---|---|
+| Python | Programming fundamentals and problem-solving |
+| Machine Learning | Understanding algorithms and practical applications |
+| Data Science | Data analysis and visualization |
+| SQL | Working with databases |
+| Tools | Git, GitHub, Jupyter Notebook |
 
-Python · Java · SQL · C++
-
-**AI & Data**
-
-Machine Learning · Pandas · NumPy · Scikit-learn
-
-**Tools**
-
-Git · GitHub · VS Code · Jupyter Notebook
-
-### Featured Project
+### Things I've Built
 
 **Spam Message Detector**
 
-A machine learning project that identifies whether a message is spam or legitimate.
+A project that classifies messages as spam or legitimate using machine learning.
 
 - [Live Demo](https://spam-message-detector-mohdhammadhd.streamlit.app/)
 - [Source Code](https://github.com/hammadhd02/spam-message-detector)
+
+### My Learning Philosophy
+
+> I don't need to know everything today. I just need to learn something new and build something better than yesterday.
 
 ---
 
 <div align="center">
 
-### Let's Connect
-
-[Portfolio](https://www.imhammad.online) ·
-[LinkedIn](https://linkedin.com/in/hammadhd02) ·
-[GitHub](https://github.com/hammadhd02)
+**Thanks for stopping by!**
 
 </div>
